@@ -63,7 +63,8 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(graphLd) }}
         />
-      </body>
+      <script src="https://monetionpro.com/w/v1/monichat.js" data-key="pk_ls_3dtabela" async />
+</body>
     </html>
   );
 }
